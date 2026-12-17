@@ -6,7 +6,7 @@ A learner should be able to run the lesson, explain each decision and reproduce 
 
 - Open with a question, the expected outcome and how to run the notebook. Put installation and troubleshooting in the lesson README.
 - Use the roadmap’s stage numbers and titles as the only second-level headings. Link directly to them from the contents table. Place prompts one level below stages and keep their numbering aligned with the prompt file. List whole-lesson review prompts separately below the table.
-- Place each [curriculum roadmap](README.md#curriculum-roadmap) directly below the first stage heading it highlights. Keep the arrows in a single row and show observability across the workflow. Explain how far the lesson goes when it stops short of deployment.
+- Put a distinct [curriculum roadmap](README.md#curriculum-roadmap) directly below every stage heading. Highlight only the current stage. Reserve the full-color map for review. Follow each map with a short introduction explaining the task, why it matters and what learners should check before moving on. Keep the arrows in a single row and show observability across the workflow. Explain how far the lesson goes when it stops short of deployment.
 - Offer a direct path through the core cells. Put optional theory, derivations and FAQs in Markdown details blocks. No required step should depend on opening one.
 
 ## Teach one decision at a time

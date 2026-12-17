@@ -18,13 +18,13 @@ How well can you predict a molecule’s water solubility from four features? In 
 
 The notebook automatically uses the CSV in its working folder. If the file is missing, it downloads the data from the public source. Keep the CSV beside the notebook to run the analysis offline.
 
-Follow the seven stages in order. Prompts 9 and 10 review the whole workflow. Pause at each checkpoint and try the exercises. You can skip the deep dives on your first pass. The model report card at the end summarizes your run.
+Follow the seven stages in order. Each stage opens with its position on the roadmap and a short explanation of what to do and what to look for. Prompts 9 and 10 review the whole workflow. Pause at each checkpoint and try the exercises. You can skip the deep dives on your first pass. The model report card at the end summarizes your run.
 
 ## About the diagrams
 
 The diagrams show the reference run. When you change the model, compare your updated tables and report card with those images. The GitHub and Colab versions load images from GitHub. The offline learner kit uses the included `images/` folder.
 
-To redraw the figures, install Matplotlib and run [diagrams.ipynb](diagrams.ipynb) in Jupyter from this folder. It runs the lesson, saves the model and writes the [15 PNGs](images/). The lesson itself requires no plotting code.
+To redraw the figures, install Matplotlib and run [diagrams.ipynb](diagrams.ipynb) in Jupyter from this folder. It runs the lesson, saves the model and writes the [19 PNGs](images/). The lesson itself requires no plotting code.
 
 ## Check your results
 
