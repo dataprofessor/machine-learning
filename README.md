@@ -14,7 +14,9 @@ Each published lesson has its own folder. Select a lesson for instructions, code
 
 ## Curriculum roadmap
 
-Use these seven stages to guide your own machine learning projects.
+[![Seven stages of machine learning, from framing the problem to deployment. Observability spans all stages, and monitoring can lead back to training.](assets/curriculum-roadmap.png)](assets/curriculum-roadmap.png)
+
+Observability connects all seven stages. For example, if prediction errors rise after deployment, check the input data and training records before deciding whether to retrain.
 
 | Stage | Question you’ll answer |
 | --- | --- |
