@@ -14,7 +14,7 @@ Each published lesson has its own folder. Select a lesson for instructions, code
 
 ## Curriculum roadmap
 
-In the next planned lesson, you’ll turn your first model into a Streamlit app. Then you’ll explore seven stages of a machine learning project that you can apply to your own datasets.
+Use these seven stages to guide your own machine learning projects.
 
 | Stage | Question you’ll answer |
 | --- | --- |
