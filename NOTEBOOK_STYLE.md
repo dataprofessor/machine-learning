@@ -25,11 +25,11 @@ Use this pattern where it helps. Combine short explanations and skip unnecessary
 >
 > **Your turn** · What would a high training score and a low validation score suggest?
 
-Keep model choices, transformations and checks visible. Fold only plotting details and give each folded cell a meaningful title. Make sure the notebook still reads well with every cell expanded. Include a concrete interpretation under important outputs.
+Keep model choices, transformations and checks visible. Move figure generation into a companion `diagrams.ipynb` that runs the lesson. Save PNGs in `images/` and insert them in Markdown cells with descriptive alt text. Include a concrete interpretation under important outputs.
 
 ## Make evidence easy to read
 
-- Generate plots from computed values. Use short titles, labeled axes, units, consistent scales for comparisons and direct labels where space permits.
+- Generate plots from computed values. Label saved diagrams as reference results and keep the corresponding live measurements in the lesson. Refresh images after changes to the data or model. Use short titles, labeled axes, units, consistent scales for comparisons and direct labels where space permits.
 - Use dark ink `#122C42` on white. Pair blue `#165C9C` with teal `#006C60` for comparisons and reserve amber `#914707` for emphasis. Include text or shape cues alongside color.
 - Show individual folds alongside their mean and variation. Identify the statistic behind an error bar. Link unusual examples across related charts with matching labels.
 - Close with a report card generated from the run. Include data counts, decision criterion, selected model, evaluation metrics, software version and saved artifact where applicable.
