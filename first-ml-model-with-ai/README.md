@@ -18,7 +18,7 @@ How well can you predict a molecule’s water solubility from four features? In 
 
 The notebook automatically uses the CSV in its working folder. If the file is missing, it downloads the data from the public source. Keep the CSV beside the notebook to run the analysis offline.
 
-Follow the four parts in order. Pause at each checkpoint and try the exercises. You can skip the deep dives on your first pass. The model report card at the end summarizes your run.
+Follow the seven stages in order. Prompts 9 and 10 review the whole workflow. Pause at each checkpoint and try the exercises. You can skip the deep dives on your first pass. The model report card at the end summarizes your run.
 
 ## About the diagrams
 

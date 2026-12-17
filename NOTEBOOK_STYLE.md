@@ -5,19 +5,19 @@ A learner should be able to run the lesson, explain each decision and reproduce 
 ## Give learners a route
 
 - Open with a question, the expected outcome and how to run the notebook. Put installation and troubleshooting in the lesson README.
-- Use a short linked contents table. Give each part an outcome and group related steps under descriptive headings. Use the roadmap’s exact stage numbers and titles. Label AI prompts separately and match their numbers to the prompt file. Show both ranges in the contents table.
-- Reuse the [curriculum roadmap](README.md#curriculum-roadmap) immediately below each part heading, before any prompt or code. Highlight relevant stages in a single row and show observability across the workflow. Say what the lesson actually covers, especially when it stops short of deployment.
+- Use the roadmap’s stage numbers and titles as the only second-level headings. Link directly to them from the contents table. Place prompts one level below stages and keep their numbering aligned with the prompt file. List whole-lesson review prompts separately below the table.
+- Place each [curriculum roadmap](README.md#curriculum-roadmap) directly below the first stage heading it highlights. Keep the arrows in a single row and show observability across the workflow. Explain how far the lesson goes when it stops short of deployment.
 - Offer a direct path through the core cells. Put optional theory, derivations and FAQs in Markdown details blocks. No required step should depend on opening one.
 
 ## Teach one decision at a time
 
 Use this pattern where it helps. Combine short explanations and skip unnecessary labels.
 
-> ### Stage 4 · Train models
+> ## Stage 4 · Train models
 >
 > How well does linear regression predict values it hasn’t seen?
 >
-> #### Prompt 3 · Establish a baseline
+> ### Prompt 3 · Establish a baseline
 >
 > Use the exact prompt from the lesson.
 >
