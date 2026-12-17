@@ -29,3 +29,5 @@ Observability connects all seven stages. For example, if prediction errors rise 
 | 7. Deploy and monitor | How do you serve predictions in an app and decide when to retrain the model? |
 
 Follow the core lessons to build the project end to end. Planned deep dives explore topics such as feature scaling, gradient boosting and prediction intervals.
+
+[Notebook design standard for lesson authors](NOTEBOOK_STYLE.md)

@@ -16,11 +16,9 @@ How well can you predict a molecule’s water solubility from four features? In 
 
 **Local Jupyter** — Clone the repository or download and extract the ZIP from **Code → Download ZIP**. Open the `first-ml-model-with-ai` folder. Install pandas, NumPy, Matplotlib, joblib and scikit-learn in your notebook’s Python environment. The reference run used scikit-learn 1.9.1.
 
-For offline use, keep the CSV in the same folder as the notebook. Replace the `DATA_URL` assignment in the first code cell with the following line, then run the cells in order.
+The notebook automatically uses the CSV in its working folder. If the file is missing, it downloads the data from the public source. Keep the CSV beside the notebook for offline use.
 
-```python
-DATA_URL = "delaney_solubility_with_descriptors.csv"
-```
+Follow the four parts in order, including the chart cells. Pause at each checkpoint and try the exercises. You can skip the deep dives on your first pass. The model report card at the end summarizes your run.
 
 ## Check your results
 
