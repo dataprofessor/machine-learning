@@ -52,7 +52,7 @@ Build a linear regression baseline. Compare training and validation scores.
 Now try a random forest and compare it to the baseline. What do its settings do, and how do the scores change if I make the trees shallower or deeper?
 ```
 
-## Stage 5 · Validate and choose
+## Stage 5 · Validate and select models
 
 Compare the candidates on the same five folds of the development data. Choose the model with the highest mean validation R².
 

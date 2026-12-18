@@ -24,7 +24,7 @@ Observability connects all seven stages. For example, if prediction errors rise 
 | 2. Collect and label data | Where do the labels come from, and what should you do when some are missing? |
 | 3. Prepare data | How do you split the data, handle missing values and keep future information out of training? |
 | 4. Train models | Can linear regression, a decision tree or a random forest beat a simple baseline? |
-| 5. Validate and choose | Which model performs consistently across the same validation folds? |
+| 5. Validate and select models | Which model performs consistently across the same validation folds? |
 | 6. Evaluate and interpret | How far off are predictions on the held-out test set, and which examples have the largest errors? |
 | 7. Deploy and monitor | How do you serve predictions in an app and decide when to retrain the model? |
 
