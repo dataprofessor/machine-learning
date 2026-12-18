@@ -27,6 +27,8 @@ Use this pattern where it helps. Combine short explanations and skip unnecessary
 >
 > **Your turn** · What would a high training score and a low validation score suggest?
 
+Place a short explanation immediately above every learner code cell. Say what the code does and what to check. Put this guidance after any quoted prompt, image or optional challenge. Give consecutive code cells separate introductions.
+
 Keep model choices, transformations and checks visible. Move figure generation into a companion `diagrams.ipynb` that runs the lesson. Save PNGs in `images/` and insert them in Markdown cells with descriptive alt text. Include a concrete interpretation under important outputs.
 
 ## Make evidence easy to read
